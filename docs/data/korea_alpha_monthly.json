@@ -1,110 +1,110 @@
 [
   {
     "YM": "2025-08",
-    "KOSPI_ret_vs_EEM_ret": 0.3913280622796262,
+    "KOSPI_ret_vs_EEM_ret": 0.391325075229778,
     "n_em": 18,
     "KOSPI_ret_vs_DXY_chg": 0.1610519776056888,
     "n_dxy": 18,
-    "alpha_vs_fed_net_liquidity": -0.2995365862873574,
+    "alpha_vs_fed_net_liquidity": -0.2995381277854207,
     "n_alpha": 16
   },
   {
     "YM": "2025-09",
-    "KOSPI_ret_vs_EEM_ret": 0.3264064548927609,
+    "KOSPI_ret_vs_EEM_ret": 0.3264105282599168,
     "n_em": 20,
     "KOSPI_ret_vs_DXY_chg": -0.0315881790539605,
     "n_dxy": 20,
-    "alpha_vs_fed_net_liquidity": 0.1912436096257288,
+    "alpha_vs_fed_net_liquidity": 0.1912431740620355,
     "n_alpha": 20
   },
   {
     "YM": "2025-10",
-    "KOSPI_ret_vs_EEM_ret": 0.2413157654270009,
+    "KOSPI_ret_vs_EEM_ret": 0.2413162333240874,
     "n_em": 17,
     "KOSPI_ret_vs_DXY_chg": -0.2371199054745365,
     "n_dxy": 17,
-    "alpha_vs_fed_net_liquidity": -0.1223904968385074,
+    "alpha_vs_fed_net_liquidity": -0.1223911305403962,
     "n_alpha": 17
   },
   {
     "YM": "2025-11",
-    "KOSPI_ret_vs_EEM_ret": 0.186360329026099,
+    "KOSPI_ret_vs_EEM_ret": 0.1863593096658315,
     "n_em": 18,
     "KOSPI_ret_vs_DXY_chg": -0.1239432316038123,
     "n_dxy": 18,
-    "alpha_vs_fed_net_liquidity": 0.030551077296849,
+    "alpha_vs_fed_net_liquidity": 0.0305512681692039,
     "n_alpha": 18
   },
   {
     "YM": "2025-12",
-    "KOSPI_ret_vs_EEM_ret": -0.0286831309669239,
+    "KOSPI_ret_vs_EEM_ret": -0.0286832482006466,
     "n_em": 20,
     "KOSPI_ret_vs_DXY_chg": 0.0598774877936643,
     "n_dxy": 20,
-    "alpha_vs_fed_net_liquidity": -0.1235840890103695,
+    "alpha_vs_fed_net_liquidity": -0.1235841968449074,
     "n_alpha": 20
   },
   {
     "YM": "2026-01",
-    "KOSPI_ret_vs_EEM_ret": 0.4435923024552494,
+    "KOSPI_ret_vs_EEM_ret": 0.4435921423416376,
     "n_em": 18,
     "KOSPI_ret_vs_DXY_chg": -0.1510969621240107,
     "n_dxy": 18,
-    "alpha_vs_fed_net_liquidity": 0.0208496109099302,
+    "alpha_vs_fed_net_liquidity": 0.0208499011077684,
     "n_alpha": 18
   },
   {
     "YM": "2026-02",
-    "KOSPI_ret_vs_EEM_ret": -0.0100760970943814,
+    "KOSPI_ret_vs_EEM_ret": -0.010075296641604,
     "n_em": 16,
     "KOSPI_ret_vs_DXY_chg": -0.5275112685344474,
     "n_dxy": 16,
-    "alpha_vs_fed_net_liquidity": 0.2016201006906968,
+    "alpha_vs_fed_net_liquidity": 0.2016200644128457,
     "n_alpha": 16
   },
   {
     "YM": "2026-03",
-    "KOSPI_ret_vs_EEM_ret": -0.3945688729081765,
+    "KOSPI_ret_vs_EEM_ret": -0.3945683832254263,
     "n_em": 20,
     "KOSPI_ret_vs_DXY_chg": 0.3691570583867771,
     "n_dxy": 20,
-    "alpha_vs_fed_net_liquidity": 0.2105133799562895,
+    "alpha_vs_fed_net_liquidity": 0.2105133320905254,
     "n_alpha": 20
   },
   {
     "YM": "2026-04",
-    "KOSPI_ret_vs_EEM_ret": 0.3643317544582428,
+    "KOSPI_ret_vs_EEM_ret": 0.3643315020963106,
     "n_em": 20,
     "KOSPI_ret_vs_DXY_chg": -0.1896772368104039,
     "n_dxy": 20,
-    "alpha_vs_fed_net_liquidity": 0.0993194085386987,
+    "alpha_vs_fed_net_liquidity": 0.0993193257163824,
     "n_alpha": 20
   },
   {
     "YM": "2026-05",
-    "KOSPI_ret_vs_EEM_ret": 0.5453032164081185,
+    "KOSPI_ret_vs_EEM_ret": 0.5453036762515943,
     "n_em": 15,
     "KOSPI_ret_vs_DXY_chg": -0.2081648716748954,
     "n_dxy": 15,
-    "alpha_vs_fed_net_liquidity": 0.0213774485625335,
+    "alpha_vs_fed_net_liquidity": 0.0213772172463205,
     "n_alpha": 15
   },
   {
     "YM": "2026-06",
-    "KOSPI_ret_vs_EEM_ret": 0.5528688381013409,
+    "KOSPI_ret_vs_EEM_ret": 0.5528680607309112,
     "n_em": 18,
     "KOSPI_ret_vs_DXY_chg": -0.252249865982734,
     "n_dxy": 18,
-    "alpha_vs_fed_net_liquidity": 0.0337921330635783,
+    "alpha_vs_fed_net_liquidity": 0.0337920831050318,
     "n_alpha": 18
   },
   {
     "YM": "2026-07",
-    "KOSPI_ret_vs_EEM_ret": 0.6481829425565948,
+    "KOSPI_ret_vs_EEM_ret": 0.648182159317557,
     "n_em": 12,
     "KOSPI_ret_vs_DXY_chg": -0.2775275306173096,
     "n_dxy": 12,
-    "alpha_vs_fed_net_liquidity": 0.243386980895292,
+    "alpha_vs_fed_net_liquidity": 0.2433867976391905,
     "n_alpha": 12
   }
 ]
