@@ -1,7 +1,7 @@
 ﻿relationship,corr,abs_corr,n
-foreign_netbuy vs EEM_ret,0.22110457217391857,0.22110457217391857,220
+KOSPI_ret vs EEM_ret (전체),0.28453751878657824,0.28453751878657824,212
+foreign_netbuy vs EEM_ret,0.2211046510173712,0.2211046510173712,220
+korea_alpha vs DXY_pct_change,0.160794916030627,0.160794916030627,212
 foreign_netbuy vs DXY_pct_change,-0.14549504356521176,0.14549504356521176,220
-korea_alpha vs DXY_pct_change,,,0
-korea_alpha vs fed_net_liquidity,,,0
-KOSPI_ret vs EEM_ret (전체),,,0
-KOSPI_ret vs DXY_pct_change (전체),,,0
+KOSPI_ret vs DXY_pct_change (전체),-0.05716126514054413,0.05716126514054413,212
+korea_alpha vs fed_net_liquidity,-0.021279916560863164,0.021279916560863164,210
