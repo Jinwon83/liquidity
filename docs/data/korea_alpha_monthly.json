@@ -1,101 +1,101 @@
 [
   {
     "YM": "2025-08",
-    "KOSPI_ret_vs_EEM_ret": 0.3913262973148437,
+    "KOSPI_ret_vs_EEM_ret": 0.391325075229778,
     "n_em": 18,
     "KOSPI_ret_vs_DXY_chg": 0.1610519776056888,
     "n_dxy": 18,
-    "alpha_vs_fed_net_liquidity": -0.2995365482779064,
+    "alpha_vs_fed_net_liquidity": -0.2995381277854207,
     "n_alpha": 16
   },
   {
     "YM": "2025-09",
-    "KOSPI_ret_vs_EEM_ret": 0.326413748653133,
+    "KOSPI_ret_vs_EEM_ret": 0.3264105282599168,
     "n_em": 20,
     "KOSPI_ret_vs_DXY_chg": -0.0315881790539605,
     "n_dxy": 20,
-    "alpha_vs_fed_net_liquidity": 0.1912443126305082,
+    "alpha_vs_fed_net_liquidity": 0.1912431740620355,
     "n_alpha": 20
   },
   {
     "YM": "2025-10",
-    "KOSPI_ret_vs_EEM_ret": 0.2413172095172947,
+    "KOSPI_ret_vs_EEM_ret": 0.2413162333240874,
     "n_em": 17,
     "KOSPI_ret_vs_DXY_chg": -0.2371199054745365,
     "n_dxy": 17,
-    "alpha_vs_fed_net_liquidity": -0.1223912878861717,
+    "alpha_vs_fed_net_liquidity": -0.1223911305403962,
     "n_alpha": 17
   },
   {
     "YM": "2025-11",
-    "KOSPI_ret_vs_EEM_ret": 0.1863598014262502,
+    "KOSPI_ret_vs_EEM_ret": 0.1863593096658315,
     "n_em": 18,
     "KOSPI_ret_vs_DXY_chg": -0.1239432316038123,
     "n_dxy": 18,
-    "alpha_vs_fed_net_liquidity": 0.0305513215264466,
+    "alpha_vs_fed_net_liquidity": 0.0305512681692039,
     "n_alpha": 18
   },
   {
     "YM": "2025-12",
-    "KOSPI_ret_vs_EEM_ret": -0.028685077825775,
+    "KOSPI_ret_vs_EEM_ret": -0.0286832482006466,
     "n_em": 20,
     "KOSPI_ret_vs_DXY_chg": 0.0598774877936643,
     "n_dxy": 20,
-    "alpha_vs_fed_net_liquidity": -0.1235840786739772,
+    "alpha_vs_fed_net_liquidity": -0.1235841968449074,
     "n_alpha": 20
   },
   {
     "YM": "2026-01",
-    "KOSPI_ret_vs_EEM_ret": 0.4435920356703316,
+    "KOSPI_ret_vs_EEM_ret": 0.4435921423416376,
     "n_em": 18,
     "KOSPI_ret_vs_DXY_chg": -0.1510969621240107,
     "n_dxy": 18,
-    "alpha_vs_fed_net_liquidity": 0.0208496873423729,
+    "alpha_vs_fed_net_liquidity": 0.0208499011077684,
     "n_alpha": 18
   },
   {
     "YM": "2026-02",
-    "KOSPI_ret_vs_EEM_ret": -0.0100762523533224,
+    "KOSPI_ret_vs_EEM_ret": -0.010075296641604,
     "n_em": 16,
     "KOSPI_ret_vs_DXY_chg": -0.5275112685344474,
     "n_dxy": 16,
-    "alpha_vs_fed_net_liquidity": 0.2016200069788487,
+    "alpha_vs_fed_net_liquidity": 0.2016200644128457,
     "n_alpha": 16
   },
   {
     "YM": "2026-03",
-    "KOSPI_ret_vs_EEM_ret": -0.3945683406184255,
+    "KOSPI_ret_vs_EEM_ret": -0.3945683832254263,
     "n_em": 20,
     "KOSPI_ret_vs_DXY_chg": 0.3691570583867771,
     "n_dxy": 20,
-    "alpha_vs_fed_net_liquidity": 0.2105134177496976,
+    "alpha_vs_fed_net_liquidity": 0.2105133320905254,
     "n_alpha": 20
   },
   {
     "YM": "2026-04",
-    "KOSPI_ret_vs_EEM_ret": 0.3643322369891993,
+    "KOSPI_ret_vs_EEM_ret": 0.3643315020963106,
     "n_em": 20,
     "KOSPI_ret_vs_DXY_chg": -0.1896772368104039,
     "n_dxy": 20,
-    "alpha_vs_fed_net_liquidity": 0.0993192684531919,
+    "alpha_vs_fed_net_liquidity": 0.0993193257163824,
     "n_alpha": 20
   },
   {
     "YM": "2026-05",
-    "KOSPI_ret_vs_EEM_ret": 0.5453026264441093,
+    "KOSPI_ret_vs_EEM_ret": 0.5453036762515943,
     "n_em": 15,
     "KOSPI_ret_vs_DXY_chg": -0.2081648716748954,
     "n_dxy": 15,
-    "alpha_vs_fed_net_liquidity": 0.0213763789716415,
+    "alpha_vs_fed_net_liquidity": 0.0213772172463205,
     "n_alpha": 15
   },
   {
     "YM": "2026-06",
-    "KOSPI_ret_vs_EEM_ret": 0.5528667736342073,
+    "KOSPI_ret_vs_EEM_ret": 0.5528680607309112,
     "n_em": 18,
     "KOSPI_ret_vs_DXY_chg": -0.252249865982734,
     "n_dxy": 18,
-    "alpha_vs_fed_net_liquidity": 0.0337920474094116,
+    "alpha_vs_fed_net_liquidity": 0.0337920831050318,
     "n_alpha": 18
   },
   {
