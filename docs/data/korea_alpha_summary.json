@@ -1,20 +1,20 @@
 [
   {
     "relationship": "KOSPI_ret vs EEM_ret (전체)",
-    "corr": 0.2845374613311325,
-    "abs_corr": 0.2845374613311325,
+    "corr": 0.2845378601097925,
+    "abs_corr": 0.2845378601097925,
     "n": 212
   },
   {
     "relationship": "foreign_netbuy vs EEM_ret",
-    "corr": 0.2211045721739185,
-    "abs_corr": 0.2211045721739185,
+    "corr": 0.2211045045400023,
+    "abs_corr": 0.2211045045400023,
     "n": 220
   },
   {
     "relationship": "korea_alpha vs fed_net_liquidity",
-    "corr": -0.0212799340901584,
-    "abs_corr": 0.0212799340901584,
+    "corr": -0.0212799595602988,
+    "abs_corr": 0.0212799595602988,
     "n": 210
   },
   {
